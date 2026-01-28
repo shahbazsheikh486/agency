@@ -1,0 +1,501 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style-type: none;
+}
+
+a {
+    text-decoration: none;
+
+
+}
+
+header {
+    width: 100%;
+    height: 750px;
+    background-color: #F5ECDB;
+}
+
+.container {
+    width: 1200px;
+    margin: auto;
+}
+
+.text {
+    width: 1200px;
+    height: 50px;
+    position: absolute;
+    top: 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+
+
+}
+
+.logo {
+    text-transform: uppercase;
+    font-family: "Jost", sans-serif;
+}
+
+header .logo a {
+    color: #f26200;
+}
+
+.bold {
+    font-weight: 700 !important;
+}
+
+header ul li {
+    list-style-type: none;
+    display: inline;
+    padding: 20px;
+    font-family: "Jost", sans-serif;
+
+}
+
+header ul li a {
+    color: rgb(58, 58, 58);
+}
+
+header ul li a:hover {
+    color: black;
+}
+
+.center {
+    width: 700px;
+    height: 300px;
+    position: absolute;
+    top: 250px;
+    left: 300px;
+
+
+
+}
+
+header .center h1 {
+    font-size: 4rem;
+    line-height: 1.3;
+    font-family: "Jost", sans-serif;
+    font-weight: 900 !important;
+    color: #f26200;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    text-align: center;
+}
+
+header .center p {
+    text-align: center;
+    font-family: "Jost", sans-serif;
+    color: black;
+    font-size: 17px;
+    line-height: 30px;
+
+}
+
+.button {
+    width: 70px;
+    height: 70px;
+    background: #f26200;
+    border-radius: 50%;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+
+}
+
+.button span {
+    width: 0;
+    height: 0;
+    border-top: 12px solid transparent;
+    border-bottom: 12px solid transparent;
+    border-left: 18px solid #fff;
+    margin-left: 4px;
+}
+
+header .button {
+    position: absolute;
+    top: 220px;
+    left: 300px;
+
+
+}
+
+
+
+.bag {
+    width: 60px;
+    height: 45px;
+    background: #f26200;
+    border-radius: 8px;
+    position: relative;
+    margin: 10px;
+}
+
+.bag .handle {
+    width: 25px;
+    height: 14px;
+    border: 4px solid #f26200;
+    border-bottom: none;
+    border-radius: 8px 8px 0 0;
+    position: absolute;
+    top: -14px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: transparent;
+}
+
+.about {
+    width: 380px;
+    height: 250px;
+    float: left;
+    margin: 10px;
+    margin-top: 100px;
+    font-family: "Jost", sans-serif;
+}
+
+section .about .bag .handle {
+    text-align: left;
+}
+
+section h3 {
+    margin-bottom: 20px;
+}
+
+section .bag {
+    margin-bottom: 35px;
+
+}
+
+section p {
+    color: grey;
+    line-height: 30px;
+    font-size: 17px;
+
+}
+
+.pictures {
+    width: 1200px;
+    height: 720px;
+    position: absolute;
+    top: 1170px;
+}
+
+.pictures h2 {
+    color: black;
+    font-family: "Jost", sans-serif;
+    font-size: 2rem;
+    margin-bottom: 3rem;
+    margin-left: 12px;
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+.work {
+    width: 370px;
+    height: 220px;
+    float: left;
+    margin: 15px;
+}
+
+.pictures img:hover {
+    transform: scale(1.05);
+    transition: 1s;
+
+}
+
+.intro {
+    width: 1200px;
+    height: 500px;
+    position: absolute;
+    top: 1920px;
+
+
+}
+
+.intro h2 {
+    color: black;
+    font-family: "Jost", sans-serif;
+    font-size: 2rem;
+    margin-bottom: 3rem;
+    margin-left: 12px;
+    font-weight: 500;
+    line-height: 1.2;
+    text-align: center;
+
+}
+
+.card {
+    width: 270px;
+    height: 320px;
+    background-color: #F5ECDB;
+    float: left;
+    margin: 15px;
+}
+
+section .card h3 {
+    color: #f26200;
+    font-family: "Jost", sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    position: absolute;
+    top: 145px;
+}
+
+section .card h3 {
+    margin-left: 33px;
+
+}
+
+section .card span {
+    color: grey;
+    font-size: 14px;
+    font-family: "Jost", sans-serif;
+    position: absolute;
+    top: 190px;
+}
+
+section .card span {
+    margin-left: 30px;
+}
+
+section .card p {
+    color: grey;
+    font-family: "Jost", sans-serif;
+    font-size: 16px;
+    margin-left: 30px;
+    margin-top: 20px;
+}
+
+.profile {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    margin-left: 170px;
+    margin-top: 35px;
+    overflow: hidden;
+    background-color: #f26200;
+}
+
+.abc {
+    width: 700px;
+    height: 200px;
+    margin-top: 100px;
+
+
+}
+
+.blog {
+    width: 100%;
+    height: 870px;
+    background-color: #F5ECDB;
+    position: absolute;
+    top: 2450px;
+}
+
+section .abc h2 {
+    color: black;
+    font-size: 32px;
+    font-weight: 700 !important;
+    font-family: "Jost", sans-serif;
+    margin-bottom: 15px;
+}
+
+section .abc p {
+    color: grey;
+    font-size: 1.25rem;
+    font-weight: 300;
+    font-family: "Jost", sans-serif;
+    line-height: 35px;
+}
+
+.sec {
+    float: left;
+    margin: 10px;
+    margin-top: -0;
+}
+
+.count {
+    width: 380px;
+    height: 230px;
+    margin-left: 10px;
+    float: left;
+    margin: 10px;
+}
+
+.profile2 {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: black;
+    overflow: hidden;
+    margin-top: -50px;
+
+}
+
+section .count span {
+    color: #000;
+    font-size: 17px;
+    font-family: "Jost", sans-serif;
+    line-height: 30px;
+}
+
+section .count h3 a {
+    color: #000;
+    font-size: 26px;
+    font-family: "Jost", sans-serif;
+    font-weight: normal;
+    margin-bottom: 30px;
+
+}
+
+section .count p {
+    margin-left: 70px;
+    line-height: 20px;
+    color: black;
+    font-size: 14px;
+    font-family: "Jost", sans-serif;
+}
+
+.icon {
+    width: 100%;
+    height: 280px;
+    position: absolute;
+    top: 3320px;
+}
+
+.in {
+    width: 1200px;
+    height: 150px;
+    margin-top: 70px;
+}
+
+section .in img {
+    margin: 19px;
+}
+
+.inter {
+    width: 100%;
+    height: 700px;
+    background-color: #F5ECDB;
+    position: absolute;
+    top: 3600px;
+}
+
+.alpha {
+    width: 280px;
+    height: 260px;
+    float: left;
+    margin: 10px;
+    margin-top: 120px;
+    margin-right: 130px;
+}
+
+.row {
+    width: 180px;
+    height: 260px;
+    float: left;
+    margin: 10px;
+    margin-top: 120px;
+    margin-right: 100px;
+}
+
+.row2 {
+    width: 80px;
+    height: 260px;
+    float: left;
+    margin: 10px;
+    margin-top: 120px;
+    margin-right: 200px;
+
+    float: left;
+    margin: 10px;
+    margin-top: 120px;
+    margin-right: 200px;
+}
+
+.row3 {
+    width: 8cap;
+    height: 260px;
+    float: left;
+    margin: 10px;
+    margin-top: 120px;
+}
+
+footer .alpha a {
+    font-family: "Jost", sans-serif;
+    text-transform: uppercase;
+    font-weight: bold;
+    color: #f26200;
+    font-size: 17px;
+}
+
+.alpha a:hover {
+    color: #000;
+}
+
+footer .alpha p {
+    color: grey;
+    font-family: "Jost", sans-serif;
+    font-size: 17px;
+    margin-top: 10px;
+    line-height: 30px;
+
+}
+
+footer .row ul li a {
+    color: grey;
+    font-size: 17px;
+    font-family: "Jost", sans-serif;
+    line-height: 40px;
+
+
+}
+
+.row ul li a:hover {
+    color: #000;
+}
+
+footer .row2 ul li a {
+    color: grey;
+    font-size: 17px;
+    font-family: "Jost", sans-serif;
+    line-height: 40px;
+
+}
+
+footer .row3 ul li a {
+    color: grey;
+    font-size: 17px;
+    font-family: "Jost", sans-serif;
+    line-height: 40px;
+
+}
+
+.row2 ul li a:hover {
+    color: #000;
+
+}
+
+.row3 ul li a:hover {
+    color: #000;
+
+}
+
+.font {
+    width: 300px;
+    height: 100px;
+    background-color: aquamarine;
+    margin: auto;
+    margin-top: 450px;
+
+}
